@@ -4,7 +4,7 @@ build:
 
 build-FrankleHighscoresFunction:
 	npm install
-	npx tsc
+	node node_modules/typescript/lib/tsc.js
 	cp -r dist/* $(ARTIFACTS_DIR)/
 
 .PHONY: init
